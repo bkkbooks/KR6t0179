@@ -1,0 +1,118 @@
+canonical_identifier: bkk:krp/KR6t0179/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0179/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0179_001-T.yaml, hash: 'sha256:52e78351841636694fb6988cc3b501633b557538bbc43fb790370b729ff5305e'}
+  - {seq: 2, filename: KR6t0179_002-T.yaml, hash: 'sha256:98f7383d7aed656acc3dd20775d979a648f5a2b480ffd91c3785935937fe1a41'}
+  - {seq: 3, filename: KR6t0179_003-T.yaml, hash: 'sha256:6386b34db52d47ac3ce3e9a5454db98e5b0588d9b5de62fe0fc548b0212e78d6'}
+  - {seq: 4, filename: KR6t0179_004-T.yaml, hash: 'sha256:673a961cd9b2e55ab3373ab27add5172f3628b53927f7ab38a0d56ceb34000a5'}
+  - {seq: 5, filename: KR6t0179_005-T.yaml, hash: 'sha256:33212d4b86e62d4235d862910573c34f55079557679256d149db1a4d510636d1'}
+  - {seq: 6, filename: KR6t0179_006-T.yaml, hash: 'sha256:e89dbceaf31fdbd4672998af1b530b209492f9c7a81ae70a11e24f2dc0d471e1'}
+  - {seq: 7, filename: KR6t0179_007-T.yaml, hash: 'sha256:a10f12df29b400b2d22b663d09f3f65f9fefd656148e4924b98222c9cce7955e'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0179_001-T.markers.yaml, hash: 'sha256:cf270ff916bae97518b8b692751231e3e08731955438dc3cac42891201bc451c'}
+  - {seq: 2, role: markers, filename: assets/KR6t0179_002-T.markers.yaml, hash: 'sha256:5c2dba1b2c4092577dc2d7edb5668bca77f2cf1f1000df35257f7d4b25f7ea43'}
+  - {seq: 3, role: markers, filename: assets/KR6t0179_003-T.markers.yaml, hash: 'sha256:27be47d49d4ddf006eb10479d22f2c7d7cc3781d9df64b256310426eb64154fd'}
+  - {seq: 4, role: markers, filename: assets/KR6t0179_004-T.markers.yaml, hash: 'sha256:8c924f140b44d5bcbeeec32ccd4fdba8a443086e4674e4a661d7087ba05ee1d9'}
+  - {seq: 5, role: markers, filename: assets/KR6t0179_005-T.markers.yaml, hash: 'sha256:a397d338efcc2c2d60fe98e14d0d0a04a8b751bbdacb4557febb20af32950f80'}
+  - {seq: 6, role: markers, filename: assets/KR6t0179_006-T.markers.yaml, hash: 'sha256:3d96732513edb77e73faa4383b527934e0ed9206b4722bff88b9f790480d9e7f'}
+  - {seq: 7, role: markers, filename: assets/KR6t0179_007-T.markers.yaml, hash: 'sha256:c78ac3616539217434be6b1408b0d910725413e167010c4a844010b04b1096e1'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 3190
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 4082
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 3548
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 4153
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 4925
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 3049
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 3807
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6t0179_T_007-0101a23.h.7
+    span:
+    - body
+    - 0
+    - 3807
+  label: 小野六帖卷第七
+  type: section
+  level: 2
+metadata:
+  title: 小野六帖
+  identifiers:
+    krp: KR6t0179
+    canon: T
+    vol: '78'
+    'no': '2473'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0179.xml
+  edition:
+    short: T
+hash: sha256:010115ed80d2f56cc13358c4a6538c76a3c8c1eee8416214509a7ff4779e77ed
